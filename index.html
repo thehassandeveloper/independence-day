@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>14 August — Pakistan Independence Day</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <style>
+    :root{
+      --green:#01411C; 
+      --green-2:#0B5D2A;
+      --white:#ffffff;
+      --soft:#f8f9fa;
+    }
+
+    body{font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;}
+
+    /* Hero */
+    .hero{
+      position: relative;
+      overflow: hidden;
+      color: var(--white);
+      background: linear-gradient(135deg, var(--green) 0%, #107a3b 100%);
+      min-height: 70vh;
+      display: grid;
+      place-items: center;
+      text-align: center;
+    }
+    .hero .badge{
+      background: rgba(255,255,255,.15);
+      border: 1px solid rgba(255,255,255,.25);
+      backdrop-filter: blur(4px);
+    }
+    .hero-title{font-weight: 800; letter-spacing:.5px;}
+    .hero-sub{opacity:.95;}
+
+    .crescent{
+      position:absolute; right:5vw; top:10vh; width:160px; height:160px; border-radius:50%;
+      box-shadow: inset -40px 0 0 0 var(--white);
+      transform: rotate(-10deg);
+      opacity:.15;
+    }
+    .star{
+      --s:30px; position:absolute; right:9.5vw; top:16vh; width:0; height:0; opacity:.25;
+      border-right: var(--s) solid transparent; border-bottom: var(--s*0.7) solid var(--white);
+      border-left: var(--s) solid transparent; transform: rotate(35deg);
+    }
+    .star:before, .star:after{
+      content:""; position:absolute; left:-var(--s); top:calc(-1 * var(--s)*0.45);
+      border-right: var(--s) solid transparent; border-bottom: var(--s*0.7) solid var(--white);
+      border-left: var(--s) solid transparent; transform: rotate(-70deg);
+    }
+    .star:after{
+      transform: rotate(70deg);
+      top:calc(-1 * var(--s)*0.3);
+    }
+
+
+    .section-title{font-weight:800;}
+    .accent-bar{width:64px; height:4px; background:var(--green); border-radius:8px;}
+
+    .timeline{position:relative;}
+    .timeline::before{
+      content:""; position:absolute; left:calc(50% - 1px); top:0; bottom:0; width:2px; background:linear-gradient(var(--green), #22a35a);
+    }
+    .t-item{position:relative;}
+    .t-card{background:var(--soft); border:0; border-left:4px solid var(--green); box-shadow:0 6px 20px rgba(0,0,0,.06);}
+    .t-dot{
+      position:absolute; left:50%; transform:translateX(-50%); width:16px; height:16px; background:var(--green);
+      border:2px solid #e9f5ef; border-radius:50%; top:22px; z-index:2;
+    }
+
+    .flag-tile{border:0; box-shadow:0 6px 18px rgba(0,0,0,.06);}
+
+    .gallery img{object-fit:cover; height:220px; filter:saturate(1.05) contrast(1.05);} 
+    .gallery .card{overflow:hidden; border:0; box-shadow:0 6px 20px rgba(0,0,0,.06);} 
+    .gallery img:hover{transform:scale(1.04); transition:transform .5s ease;}
+
+    footer{background: #0e3d23; color:#cfe9db;}
+    footer a{color:#cfe9db; text-decoration: none;}
+    footer a:hover{color:#fff;}
+
+    .rounded-2xl{border-radius:1.25rem;}
+    .shadow-soft{box-shadow: 0 10px 30px rgba(0,0,0,.08);}  
+  </style>
+</head>
+<body>
+  <header class="py-3 border-bottom sticky-top" style="background:#ffffffb3; backdrop-filter: blur(8px);">
+    <div class="container d-flex flex-wrap align-items-center justify-content-between">
+      <a href="#" class="d-flex align-items-center mb-2 mb-lg-0 text-decoration-none">
+        <span class="fs-5 fw-bold text-success"><i class="bi bi-flag-fill me-2"></i>14 August</span>
+      </a>
+      <ul class="nav">
+        <li class="nav-item"><a class="nav-link link-dark" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link link-dark" href="#timeline">Timeline</a></li>
+        <li class="nav-item"><a class="nav-link link-dark" href="#flag">Flag</a></li>
+        <li class="nav-item"><a class="nav-link link-dark" href="#gallery">Gallery</a></li>
+      </ul>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="crescent"></div>
+    <div class="star"></div>
+    <div class="container position-relative">
+      <span class="badge rounded-pill px-3 py-2 mb-3"><i class="bi bi-calendar3 me-2"></i>14 August — Pakistan Independence Day</span>
+      <h1 class="display-4 hero-title mb-3">Azadi Mubarak!</h1>
+      <p class="lead hero-sub mx-auto" style="max-width: 720px;">Celebrating the spirit of freedom, unity, and resilience. Explore key moments, symbols, and personalities that shaped Pakistan.</p>
+      <div class="mt-4">
+        <a href="#about" class="btn btn-light btn-lg shadow-soft me-2 rounded-2xl"><i class="bi bi-info-circle me-2"></i>Learn More</a>
+        <a href="#gallery" class="btn btn-outline-light btn-lg rounded-2xl"><i class="bi bi-images me-2"></i>See Gallery</a>
+      </div>
+    </div>
+  </section>
+  <section id="about" class="py-5">
+    <div class="container">
+      <div class="text-center mb-4">
+        <div class="accent-bar mx-auto mb-3"></div>
+        <h2 class="section-title">About Independence Day</h2>
+        <p class="text-muted mb-0">Pakistan gained independence on <strong>14 August 1947</strong>. The day is marked with flag hoisting, parades, cultural events, and tributes to the leaders and people who led the movement for freedom.</p>
+      </div>
+      <div class="row g-4 mt-2">
+        <div class="col-md-6">
+          <div class="card flag-tile rounded-2xl p-4 h-100">
+            <div class="d-flex align-items-start">
+              <div class="display-6 me-3">🇵🇰</div>
+              <div>
+                <h5 class="fw-bold mb-1">Values We Celebrate</h5>
+                <p class="text-muted mb-0">Faith, Unity, Discipline — the guiding principles highlighted by Quaid‑e‑Azam Muhammad Ali Jinnah for a strong and prosperous nation.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card flag-tile rounded-2xl p-4 h-100">
+            <div class="d-flex align-items-start">
+              <div class="display-6 me-3"><i class="bi bi-fireworks"></i></div>
+              <div>
+                <h5 class="fw-bold mb-1">How We Observe</h5>
+                <p class="text-muted mb-0">From flag-hoisting and national songs to community service and lighting up monuments in green and white — it’s a day of gratitude and hope.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row g-4 mt-1">
+        <div class="col-md-4">
+          <div class="card rounded-2xl h-100 p-4">
+            <h6 class="text-success fw-bold mb-2"><i class="bi bi-person-badge me-2"></i>Key Figure</h6>
+            <h5 class="mb-1">Muhammad Ali Jinnah</h5>
+            <p class="text-muted mb-0">Founder of Pakistan and visionary leader who advocated for constitutionalism, rights, and nationhood.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card rounded-2xl h-100 p-4">
+            <h6 class="text-success fw-bold mb-2"><i class="bi bi-person-badge me-2"></i>Key Figure</h6>
+            <h5 class="mb-1">Allama Muhammad Iqbal</h5>
+            <p class="text-muted mb-0">Philosopher-poet who envisioned a separate homeland and inspired millions with his thought and poetry.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card rounded-2xl h-100 p-4">
+            <h6 class="text-success fw-bold mb-2"><i class="bi bi-person-badge me-2"></i>Key Figure</h6>
+            <h5 class="mb-1">Fatima Jinnah</h5>
+            <p class="text-muted mb-0">“Madar‑e‑Millat”, a symbol of resilience who supported the freedom movement and welfare of the people.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="timeline" class="py-5 bg-light">
+    <div class="container">
+      <div class="text-center mb-4">
+        <div class="accent-bar mx-auto mb-3"></div>
+        <h2 class="section-title">Milestones</h2>
+        <p class="text-muted">A brief journey towards independence.</p>
+      </div>
+      <div class="timeline">
+        <div class="row g-4 align-items-stretch">
+          <div class="col-md-6 t-item">
+            <span class="t-dot"></span>
+            <div class="card t-card rounded-2xl p-4 h-100">
+              <h6 class="text-success fw-bold mb-1">1906</h6>
+              <h5 class="mb-2">All India Muslim League Founded</h5>
+              <p class="text-muted mb-0">Established to represent Muslim interests and political rights in British India.</p>
+            </div>
+          </div>
+          <div class="col-md-6 t-item">
+            <span class="t-dot"></span>
+            <div class="card t-card rounded-2xl p-4 h-100">
+              <h6 class="text-success fw-bold mb-1">1930</h6>
+              <h5 class="mb-2">Iqbal’s Allahabad Address</h5>
+              <p class="text-muted mb-0">Presented the vision of a separate Muslim state in the northwest of India.</p>
+            </div>
+          </div>
+          <div class="col-md-6 t-item">
+            <span class="t-dot"></span>
+            <div class="card t-card rounded-2xl p-4 h-100">
+              <h6 class="text-success fw-bold mb-1">1940</h6>
+              <h5 class="mb-2">Lahore Resolution</h5>
+              <p class="text-muted mb-0">Called for autonomous states in Muslim-majority areas — a pivotal step towards Pakistan.</p>
+            </div>
+          </div>
+          <div class="col-md-6 t-item">
+            <span class="t-dot"></span>
+            <div class="card t-card rounded-2xl p-4 h-100">
+              <h6 class="text-success fw-bold mb-1">14 August 1947</h6>
+              <h5 class="mb-2">Independence</h5>
+              <p class="text-muted mb-0">Pakistan emerges as a sovereign nation; the green and white flag is hoisted for the first time.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="flag" class="py-5">
+    <div class="container">
+      <div class="text-center mb-4">
+        <div class="accent-bar mx-auto mb-3"></div>
+        <h2 class="section-title">The Flag</h2>
+        <p class="text-muted">Green represents the Muslim majority; the white bar represents religious minorities; the crescent symbolizes progress and the five-pointed star symbolizes light and knowledge.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card flag-tile rounded-2xl p-4 h-100">
+            <h5 class="fw-bold mb-1">Green Field</h5>
+            <p class="text-muted mb-0">Signifies the Muslim heritage and majority of the nation.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card flag-tile rounded-2xl p-4 h-100">
+            <h5 class="fw-bold mb-1">White Stripe</h5>
+            <p class="text-muted mb-0">Represents the rights and presence of religious minorities.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card flag-tile rounded-2xl p-4 h-100">
+            <h5 class="fw-bold mb-1">Crescent & Star</h5>
+            <p class="text-muted mb-0">Crescent for progress; star for light and knowledge.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+<section id="gallery" class="py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-4">
+      <div class="accent-bar mx-auto mb-3"></div>
+      <h2 class="section-title">Gallery</h2>
+      <p class="text-muted">Moments and symbols associated with Independence Day.</p>
+    </div>
+    <div class="row g-4 gallery">
+      <div class="col-6 col-md-3">
+        <div class="card rounded-2xl">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_Pakistan.svg/512px-Flag_of_Pakistan.svg.png" class="w-100" alt="Pakistan Flag" loading="lazy">
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="card rounded-2xl">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Minar-e-Pakistan_Lahore.JPG/640px-Minar-e-Pakistan_Lahore.JPG" class="w-100" alt="Minar-e-Pakistan" loading="lazy">
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="card rounded-2xl">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Badshahi_Mosque%2C_Lahore%2C_Pakistan.jpg/640px-Badshahi_Mosque%2C_Lahore%2C_Pakistan.jpg" class="w-100" alt="Badshahi Mosque" loading="lazy">
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="card rounded-2xl">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Quaid_e_Azam_Mausoleum.JPG/640px-Quaid_e_Azam_Mausoleum.JPG" class="w-100" alt="Mazar-e-Quaid" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  <footer class="py-4 text-center">
+    <p class="mb-0">© 2025 Pakistan Independence Day Website. All rights reserved.</p>
+  </footer>
+</body>
+</html>
